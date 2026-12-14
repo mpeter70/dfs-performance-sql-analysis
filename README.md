@@ -9,7 +9,7 @@ From September 2015 to February 2021 I entered 28,491 daily fantasy sports conte
 **Headline findings**
 
 1. **Profit was extremely concentrated in time.** One month (November 2019) produced $57,964, or 51% of career net profit. The best three months produced 91%. In the other 61 months combined, ROI was 6.8%.
-2. **Tournaments did all the work.** Large-field tournaments (GPPs) produced about 98% of profit. Cash games (50/50s, Double Ups, head-to-head) were close to break-even.
+2. **Contest-type results are incomplete.** The source records mostly stopped including head-to-head and other cash games, so tournaments dominate the data partly because of what was recorded. No contest-type profit share is claimed.
 3. **First place is the business.** 7.68% of entries finished first, and those finishes account for 80% of net profit. 52% of entries won nothing.
 4. **Specialization beat diversification.** Four sports (NFL, MLB, NBA, NHL) produced 104% of net profit. Eight other sports tested on small samples lost $6,523 combined.
 5. **Mid-size fields had the best ROI.** Fields of 1,000-10,000 entries returned 151% on 7% of volume, more than double the ROI of 10,000+ fields.
@@ -52,7 +52,7 @@ Full field definitions are in [DATA_DICTIONARY.md](DATA_DICTIONARY.md).
 
 28 of 64 months were profitable. Excluding the top three months, the remaining $147K in entry fees returned 6.8%. A tournament strategy has this shape: long stretches near break-even, paid for by rare large wins. The lesson for any ROI analysis is that the average hides the distribution. A report built on the 62.74% figure alone would overstate how repeatable the edge was.
 
-### 2. Tournaments produced about 98% of profit
+### 2. Profit by contest type (cash games under-recorded)
 
 | Sport | Contest type | Entries | Profit | ROI |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Full field definitions are in [DATA_DICTIONARY.md](DATA_DICTIONARY.md).
 | NFL | Head-to-head | 844 | $1,010 | 26.0% |
 | MLB | Head-to-head | 1,640 | $572 | 7.3% |
 
-No cash-game line earned more than $1,800.
+No cash-game line earned more than $1,800. The source records mostly stopped including head-to-head and other cash games, so these lines are under-represented. The split shows what was recorded, not which contest type performed better.
 
 ![Profitability by contest type](query7_contest_types.png)
 
